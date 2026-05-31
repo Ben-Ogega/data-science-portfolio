@@ -67,5 +67,5 @@ SQL Analysis — JOINs, CTEs, Window Functions
 
 ---
 
-*"Flawlessly at your fingertips" = consistent repetition on 
+*"Flawlessly at my fingertips" = consistent repetition on 
 real problems, not more tutorials.*
