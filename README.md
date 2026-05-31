@@ -37,8 +37,14 @@ effect on survival (p=0.0000). Wealth determined who lived.
 
 ---
 
-### 🔄 DS-P02 | Coming Soon
-NumPy & Pandas Deep Dive — messy dataset cleaning & analysis
+### ✅ DS-P02 | Pandas & NumPy — Data Cleaning & GroupBy Analysis
+**Skills:** Pandas · NumPy · Data type conversion · GroupBy · Matplotlib  
+**Summary:** Cleaned two real-world datasets, fixed European decimal 
+format across 15 columns, ran GroupBy analysis revealing survival 
+patterns on Titanic and global GDP/literacy gaps by region.  
+**Key Finding:** A 1st class woman had 96.8% survival vs 13.5% 
+for a 3rd class man. Same ship. Seven times difference.  
+🔗 [View Notebook on Kaggle](https://www.kaggle.com/code/benogega/ds-p02-pandas-numpy-data-cleaning/edit) 
 
 ### 🔄 DS-P03 | Coming Soon
 Data Visualization — multi-chart EDA report
